@@ -15,11 +15,12 @@ All functions take 3 arguments:
 
 The return value is a list of 3 elements: [quotient, numerator, denominator]
 """
+from math import floor
 
 
 def med(x, D, mixed=False):
     """Generate fraction representation using Mediant method"""
-    n1, d1 = int(x), 1
+    n1, d1 = int(floor(x)), 1
     n2, d2 = n1+1, 1
     m = 0.
     if x != n1:
